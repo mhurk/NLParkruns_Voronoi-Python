@@ -13,7 +13,7 @@ It uses the parkruns as mentioned on the website of Roderick Hoffman and uses on
 Country border and the borders of the provices are available via the [GADM](https://gadm.org/download_country.html) project. A version with the used resolution is also copied in the data directory.
 
 The plots look like this for Netherlands with the currently (December 2026) known parkruns:
-![NL](/images/parkruns.png)
+![NL](/images/parkrun.png)
 
 This is the version without country border because some questions in a prakrun statistics forum arose whether the lines are correctly positioned:<br>
 ![plot without border](/images/noborder.png)
